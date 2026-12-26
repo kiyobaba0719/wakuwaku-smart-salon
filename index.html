@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>わくわくsmartサロン</title>
-<meta name="claude:search" content="スマホの困りごとを気軽に相談できる町のお店「わくわくsmartサロン」のホームページ。サービス内容、スタッフの資格、営業時間、場所と電話番号を載せています。明るいコーラルと黄色の、やさしい丸文字のデザインで、スマホとお店のイラストがあります。スマホ教室・スマホ相談所の店舗紹介サイトです。">
+<meta name="claude:search" content="スマホの困りごとを気軽に相談できる町のお店「わくわくsmartサロン」のホームページ。サービス内容、スタッフの資格、営業時間、場所と電話番号を載せています。明るいコーラルと黄色の、やさしい丸文字のデザインで、スマホとお店のイラストがあります。スマホ教室・スマホ相談所の店舗紹介サイトで、携帯回線の契約窓口の案内もあります。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
@@ -234,13 +234,15 @@ footer b{font-family:"M PLUS Rounded 1c",sans-serif;font-size:18px}
     talk: '<path d="M4 6h24v15H14l-6 5v-5H4z" fill="#ff6b4a"/><circle cx="11" cy="13.5" r="2" fill="#fff"/><circle cx="16" cy="13.5" r="2" fill="#fff"/><circle cx="21" cy="13.5" r="2" fill="#fff"/>',
     yen: '<circle cx="16" cy="16" r="13" fill="#ff6b4a"/><path d="M10 8l6 8 6-8M16 16v9M11 17h10M11 21h10" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/>',
     shine: '<rect x="8" y="3" width="16" height="26" rx="4" fill="#ff6b4a"/><rect x="10" y="6" width="12" height="19" rx="2" fill="#fff"/><path d="M13 10l6 6M13 15l3 3" stroke="#ff6b4a" stroke-width="2.2" stroke-linecap="round"/>',
+    line: '<rect x="4" y="20" width="5" height="8" rx="1.5" fill="#ff6b4a"/><rect x="11.5" y="14" width="5" height="14" rx="1.5" fill="#ff6b4a"/><rect x="19" y="8" width="5" height="20" rx="1.5" fill="#ff6b4a"/><rect x="26" y="3" width="3" height="25" rx="1.5" fill="#ff6b4a" opacity=".5"/>',
     tool: '<path d="M21 4a7 7 0 0 0-6.6 9.3L4 23.7 8.3 28l10.4-10.4A7 7 0 0 0 28 11l-4.5 4.5-4-1-1-4L23 6a7 7 0 0 0-2-2z" fill="#ff6b4a"/>'
   };
   const svc = [
     ['talk', 'スマホのなんでも相談', 'LINEの使い方、写真の整理、設定のしかたなど。どんな小さなことでも、お気軽にどうぞ。'],
     ['yen', '料金の見直し', '今のプランが合っているか、移動通信端末診断士が明細を見ながら分かりやすくご説明します。'],
     ['shine', '画面のガラスコーティング', '大切なスマホの画面を、キズや汚れから守るコーティングを、移動通信端末コーティング士がいたします。'],
-    ['tool', 'スマホの修理', '画面が割れた、電池の減りが早いなど、移動通信端末修理士がご相談に乗ります。']
+    ['tool', 'スマホの修理', '画面が割れた、電池の減りが早いなど、移動通信端末修理士がご相談に乗ります。'],
+    ['line', 'd mobile 回線のお取り扱い', '当店は d mobile 回線のお取り扱いもしているお店です。回線のご契約もこちらでお受けします。']
   ];
   document.getElementById('svcList').innerHTML = svc.map(([k, t, d]) =>
     `<div class="svc"><div class="ic"><svg viewBox="0 0 32 32" aria-hidden="true">${icon[k]}</svg></div><h3>${t}</h3><p>${d}</p></div>`
